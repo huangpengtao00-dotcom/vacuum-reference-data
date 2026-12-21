@@ -1,0 +1,6 @@
+size,flange_bore_mm,flange_bore_in,tube_size_of_standard_weld_stubs,max_pressure_with_an_over_pressure_ring,source
+DN 10 ISO-KF,12,0.48,1/2″ (13 mm),100 psig,"MKS Instruments, ISO-KF Fittings (Series 31) technical note"
+DN 16 ISO-KF,17,0.68,1/2″ or 3/4″ (13 or 19 mm),100 psig,"MKS Instruments, ISO-KF Fittings (Series 31) technical note"
+DN 25 ISO-KF,26,1.03,1″ (25 mm),100 psig,"MKS Instruments, ISO-KF Fittings (Series 31) technical note"
+DN 40 ISO-KF,41,1.62,1 1/2″ (38 mm),75 psig,"MKS Instruments, ISO-KF Fittings (Series 31) technical note"
+DN 50 ISO-KF,52,2.06,2″ (51 mm),50 psig,"MKS Instruments, ISO-KF Fittings (Series 31) technical note"

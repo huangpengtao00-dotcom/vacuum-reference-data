@@ -1,0 +1,14 @@
+id,unit,pascal_per_unit,basis
+mbar,mbar,100.0,NIST
+pa,Pa,1.0,SI
+kpa,kPa,1000.0,SI prefix
+mpa,MPa,1000000.0,SI prefix
+bar,bar,100000.0,1 bar = 1000 mbar
+torr,Torr,133.3224,NIST
+mtorr,mTorr (micron),0.1333224,1 mTorr = 0.001 Torr
+mmhg,mmHg,133.3224,NIST lists Torr and mm Hg in one row
+atm,atm,101325.0,NIST
+at,at (kgf/cm2),98066.5,Leybold glossary: 1 at = 980.665 mbar
+psi,psi,6894.757,NIST
+inhg,inHg,3386.389,NIST
+inh2o,inH2O,249.0889,NIST

@@ -1,0 +1,5 @@
+range,abbreviation,from_mbar,to_mbar,source
+rough vacuum,RV,1000,1,"Leybold, Units and ranges of pressure"
+medium vacuum,MV,1,1e-3,"Leybold, Units and ranges of pressure"
+high vacuum,HV,1e-3,1e-7,"Leybold, Units and ranges of pressure"
+ultra-high vacuum,UHV,1e-7,(1e-14),"Leybold, Units and ranges of pressure"

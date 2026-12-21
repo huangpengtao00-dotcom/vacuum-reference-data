@@ -1,0 +1,8 @@
+id,unit,mbar_l_per_s_per_unit,basis
+mbarl,mbar l/s,1.0,base unit
+pam3,Pa m3/s,10.0,NIST
+torrl,Torr l/s,1.333224,NIST
+atmcc,atm cc/s (std cc/s),1.01325,"NIST (0 °C, 101325 Pa)"
+sccm,sccm (atm cc/min),0.0168875,NIST: atm cc/s / 60
+slm,slm (std l/min),16.8875,NIST: 1000 sccm
+lusec,lusec (micron l/s),0.001333224,1 lusec = 0.001 Torr l/s

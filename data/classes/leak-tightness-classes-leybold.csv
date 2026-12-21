@@ -1,0 +1,7 @@
+class,leak_rate_below_mbar_l_per_s,source
+water tight,0.01,"Leybold, Basics of leak detection"
+vapor tight,0.001,"Leybold, Basics of leak detection"
+oil tight,1e-05,"Leybold, Basics of leak detection"
+virus tight,1e-06,"Leybold, Basics of leak detection"
+gas tight,1e-07,"Leybold, Basics of leak detection"
+absolute tight,1e-10,"Leybold, Basics of leak detection"

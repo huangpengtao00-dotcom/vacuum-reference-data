@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these tables, please cite them as below."
+title: "Vacuum reference data: flange dimensions, pressure and leak rate units, tightness classes and vacuum ranges"
+authors:
+  - name: "Mibay Vacuum"
+    website: "https://www.mbvacuum.com"
+type: dataset
+license: CC-BY-4.0
+url: "https://www.mbvacuum.com/vacuum-pressure-unit-converter"
+repository-code: "https://github.com/huangpengtao00-dotcom/vacuum-reference-data"
+date-released: 2026-12-22
+keywords:
+  - vacuum
+  - unit conversion
+  - leak rate
+  - helium leak detection
+  - vacuum flange
+  - KF flange
+  - CF flange
